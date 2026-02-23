@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Ambiente virtual
+venv/
+env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+.cursor/
+*.swp
+*~
+
+# Dados (arquivos CSV de telemedidas)
+*.csv
+
+# Pasta de apoio/desenvolvimento (notas e scripts de debug)
+APOIO/
+
+# Arquivos de documentacao auxiliar gerados durante desenvolvimento
+explicacao_calculos.md
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/
+
+# Distribuicao
+dist/
+build/
+*.egg-info/
+
+# Logs e temporarios
+*.log
+*.tmp
+*.bak
